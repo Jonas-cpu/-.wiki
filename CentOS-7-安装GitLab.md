@@ -77,7 +77,7 @@ gitlab Reconfigured!
 这时候会提示为管理员账号设置密码。管理员账号默认username是root。
 设置完成之后即可使用root账号登录，登陆后会进入欢迎界面。
 
-gitlab-ctl常用命令介绍
+五、gitlab-ctl常用命令介绍
 
 命令	说明
 
