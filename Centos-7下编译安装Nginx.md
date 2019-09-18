@@ -10,7 +10,7 @@
 
 3.下载Nginx压缩包
 
-#wget https://nginx.org/download/nginx-1.14.2.tar.gz
+#wget https://nginx.org/download/nginx-1.14.2.tar.gz     ####若需要下载其他版本，把nginx-1.14.2.tar.gz换成想要的版本即可
 
 4.解压
 
