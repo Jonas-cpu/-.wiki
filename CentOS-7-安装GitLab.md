@@ -74,4 +74,33 @@ gitlab Reconfigured!
 将设置的域名DNS解析到服务器IP，或者修改本地host将域名指向服务器IP。
 
 访问：http://192.168.145.134/
+这时候会提示为管理员账号设置密码。管理员账号默认username是root。
+设置完成之后即可使用root账号登录，登陆后会进入欢迎界面。
 
+gitlab-ctl常用命令介绍
+
+命令	说明
+
+check-config	检查在gitlab中是否有任何配置。在指定版本中删除的rb
+
+deploy-page	安装部署页面
+
+diff-config	将用户配置与包可用配置进行比较
+
+remove-accounts	删除所有用户和组
+
+upgrade	升级
+
+service-list	查看所有服务
+
+once	如果GitLab服务停止了就启动服务，如果已启动就不做任何操作
+
+restart	重启GitLab服务
+
+start	如果GitLab服务停止了就启动服务，如果已启动就重启服务
+
+stop	停止GitLab服务
+
+status	查看GitLab服务状态
+
+reconfigure	reconfigure重新配置GitLab并启动
